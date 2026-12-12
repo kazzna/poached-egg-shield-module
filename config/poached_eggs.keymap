@@ -225,7 +225,7 @@
         graphite_symbols_layer {
             display-name = "Graphite-Symbols";
             bindings = <
-&kp LANG1  &kp LBRC   &kp RBRC   &mm_lbkt   &mm_rbkt        &kp CARET                                                            &kp PRCNT  &kp HASH        &kp LT     &kp GT     &kp DLLR   &kp LANG2
+&none      &kp LBRC   &kp RBRC   &mm_lbkt   &mm_rbkt        &kp CARET                                                            &kp PRCNT  &kp HASH        &kp LT     &kp GT     &kp DLLR   &none
 &none      &mm_semi   &kp PIPE   &kp AMPS   &mm_n0          &kp COLON                                                            &kp AT     &mm_n1          &kp LPAR   &kp RPAR   &mm_equal  &none
 &kp LGUI   &mm_n6     &mm_n7     &mm_n8     &mm_n9          &kp PLUS                                                             &kp ASTRK  &mm_n2          &mm_n3     &mm_n4     &mm_n5     &kp RGUI
 &kp LALT   &kp LCTRL  &kp TAB    &kp BSPC   &mt LSHFT SPACE &kp RET    &mo 8          &mo 8          &kp RET    &mt RSHFT SPACE  &kp DEL    &kp ESC         &kp RCTRL  &kp RALT
