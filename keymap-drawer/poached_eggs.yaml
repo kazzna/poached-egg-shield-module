@@ -1,7 +1,56 @@
 layout: {zmk_keyboard: poached_eggs}
 layers:
-  Clandor: [TAB, Q, W, R, D, B, F, J, U, P, ;, BSPC, ESC, A, S, H, T, G, Y, N, E, O, I, /, LSHFT, Z, X, C, M, V, L, K, ',', ., UP, RET, Symbols, '`', LCTRL, LALT,
-    LGUI, SPACE, Round-About, Round-About, SPACE, RGUI, RSHFT, LEFT, DOWN, RIGHT]
+  Clandor:
+  - {t: ∅, type: none}
+  - Q
+  - W
+  - R
+  - D
+  - F
+  - B
+  - J
+  - U
+  - P
+  - L
+  - {t: ∅, type: none}
+  - '`'
+  - A
+  - T
+  - S
+  - H
+  - Y
+  - G
+  - N
+  - E
+  - O
+  - I
+  - ''''
+  - LGUI
+  - Z
+  - X
+  - C
+  - M
+  - V
+  - '-'
+  - K
+  - ','
+  - .
+  - /
+  - RGUI
+  - LALT
+  - LCTRL
+  - TAB
+  - BSPC
+  - {t: SPACE, h: LSHFT}
+  - {t: RET, h: Symbols}
+  - Round-About
+  - Round-About
+  - {t: RET, h: Symbols}
+  - {t: SPACE, h: RSHFT}
+  - BSPC
+  - ESC
+  - RCTRL
+  - RALT
   Symbols:
   - TAB
   - {t: '1', s: '1'}
@@ -39,12 +88,12 @@ layers:
   - {t: '=', s: '='}
   - UP
   - RET
-  - {t: Symbols, type: held}
+  - Symbols
   - {t: '[', s: '['}
   - LCTRL
   - LALT
   - LGUI
-  - SPACE
+  - {t: SPACE, type: held}
   - Round-About
   - Round-About
   - SPACE

@@ -67,12 +67,12 @@
 
 | 左端 | 左小指 | 左薬指 | 左中指 | 左人指 | 左中央 | 左親指 | 右親指 | 右中央 | 右人指 | 右中指 | 右薬指 | 右小指 | 右端 |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
-|Tab|q <strong>Q</strong>|w <strong>W</strong>|r <strong>R</strong>|d <strong>D</strong>|b <strong>B</strong>|❌|❌|f <strong>F</strong>|j <strong>J</strong>|u <strong>U</strong>|p <strong>P</strong>|; <strong>:</strong>|Bspc|
-|Esc|a <strong>A</strong>|t <strong>T</strong>|s <strong>S</strong>|h <strong>H</strong>|y <strong>Y</strong>|❌|❌|g <strong>G</strong>|n <strong>N</strong>|e <strong>E</strong>|o <strong>O</strong>|i <strong>I</strong>|/ <strong>?</strong>|
-|L-Shift|z <strong>Z</strong>|x <strong>X</strong>|c <strong>C</strong>|m <strong>M</strong>|v <strong>V</strong>|❌|❌|l <strong>L</strong>|k <strong>K</strong>|, <strong>\<</strong>|. <strong>\></strong>|↑|Enter|
-|MO(1)|\` <strong>~</strong>|L-Ctrl|L-Alt|L-Gui|Space|MO(8)|MO(8)|Space|R-Gui|R-Shift|←|↓|→|
+||q <strong>Q</strong>|w <strong>W</strong>|r <strong>R</strong>|d <strong>D</strong>|f <strong>F</strong>|❌|❌|b <strong>B</strong>|j <strong>J</strong>|u <strong>U</strong>|p <strong>P</strong>|l <strong>L</strong>||
+|\` <strong>~</strong>|a <strong>A</strong>|t <strong>T</strong>|s <strong>S</strong>|h <strong>H</strong>|y <strong>Y</strong>|❌|❌|g <strong>G</strong>|n <strong>N</strong>|e <strong>E</strong>|o <strong>O</strong>|i <strong>I</strong>|' <strong>"</strong>|
+|L-Gui|z <strong>Z</strong>|x <strong>X</strong>|c <strong>C</strong>|m <strong>M</strong>|v <strong>V</strong>|❌|❌|- <strong>_</strong>|k <strong>K</strong>|, <strong>\<</strong>|. <strong>\></strong>|/ <strong>?</strong>|R-Gui|
+|L-Alt|L-Ctrl|Tab|Bspc|Space<br><ins>L-Shift</ins>|Enter<br><ins>MO(1)</ins>|MO(8)|MO(8)|Enter<br><ins>MO(1)</ins>|Space<br><ins>R-Shift</ins>|Bspc|Esc|R-Ctrl|R-Alt|
 
-- `l23` (h) + `l22` (t)
+- `l23` (s) + `l22` (h)
   - `MO(5)` **Layer 5: Neovim**
 
 ### Layer 1: Clandor-Symbols
