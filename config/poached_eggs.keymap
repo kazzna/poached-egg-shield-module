@@ -185,10 +185,10 @@
         default_layer {
             display-name = "Clandor";
             bindings = <
-&kp TAB    &kp Q     &kp W      &kp R      &kp D      &kp B                                    &kp F      &kp J     &kp U      &kp P      &kp SEMI   &kp BSPC
-&kp ESC    &kp A     &kp S      &kp H      &kp T      &kp G                                    &kp Y      &kp N     &kp E      &kp O      &kp I      &kp FSLH
-&kp LSHFT  &kp Z     &kp X      &kp C      &kp M      &kp V                                    &kp L      &kp K     &kp COMMA  &kp DOT    &kp UP     &kp RET
-&mo 1      &kp GRAVE &kp LCTRL  &kp LALT   &kp LGUI   &kp SPACE  &mo 8      &mo 8      &kp SPACE  &kp RGUI  &kp RSHFT  &kp LEFT   &kp DOWN   &kp RIGHT
+&none      &kp Q      &kp W      &kp R      &kp D           &kp F                                                                &kp B      &kp J           &kp U      &kp P      &kp L      &none
+&kp GRAVE  &kp A      &kp T      &kp S      &kp H           &kp Y                                                                &kp G      &kp N           &kp E      &kp O      &kp I      &kp SQT
+&kp LGUI   &kp Z      &kp X      &kp C      &kp M           &kp V                                                                &kp MINUS  &kp K           &kp COMMA  &kp DOT    &kp FSLH   &kp RGUI
+&kp LALT   &kp LCTRL  &kp TAB    &kp BSPC   &mt LSHFT SPACE &lt 1 RET  &mo 8          &mo 8          &lt 1 RET  &mt RSHFT SPACE  &kp BSPC   &kp ESC         &kp RCTRL  &kp RALT
             >;
         };
 
